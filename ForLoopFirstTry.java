@@ -6,7 +6,7 @@ import java.util.Scanner;
         int input_user;
 
 
-        System.out.println("\n\n------ WELCOME to Nested forLoop V1 ------\n\n");
+        System.out.println("\n\n------ WELCOME to Nested forLoop Pyramid V1 ------\n\n");
 
         System.err.print("Enter your Choose number: ");
         input_user = s.nextInt();
@@ -19,8 +19,8 @@ import java.util.Scanner;
 
         }
 
-            System.out.println("\n\n------ Thank you  ------\n\n");
-            System.out.println("------   BenZic  ------\n\n");
+            System.out.println("\n\n\t------ Thank you  ------\n\n");
+            System.out.println("   ------  Created By: BenZic  ------\n\n");
 
         }
     }
